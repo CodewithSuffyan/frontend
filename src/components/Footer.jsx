@@ -1,4 +1,7 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+
+import { FaFacebookF, FaTwitter, FaInstagram, FaApple, FaGooglePlay } from 'react-icons/fa';
 
 const Footer = () => {
   return (
@@ -13,13 +16,13 @@ const Footer = () => {
           </p>
         </div>
 
-     
+      
         <div className="lg:ml-10">
           <h4 className="text-[#080809] font-bold text-xl mb-8">Company</h4>
           <ul className="space-y-4 text-[#5E6282] font-medium">
-            <li><a href="#" className="hover:text-black">About</a></li>
-            <li><a href="#" className="hover:text-black">Careers</a></li>
-            <li><a href="#" className="hover:text-black">Mobile</a></li>
+            <li><Link to="/about" className="hover:text-black">About</Link></li>
+            <li><Link to="/careers" className="hover:text-black">Careers</Link></li>
+            <li><Link to="/mobile" className="hover:text-black">Mobile</Link></li>
           </ul>
         </div>
 
@@ -27,34 +30,34 @@ const Footer = () => {
         <div>
           <h4 className="text-[#080809] font-bold text-xl mb-8">Contact</h4>
           <ul className="space-y-4 text-[#5E6282] font-medium">
-            <li><a href="#" className="hover:text-black">Help/FAQ</a></li>
-            <li><a href="#" className="hover:text-black">Press</a></li>
-            <li><a href="#" className="hover:text-black">Affiliates</a></li>
+            <li><Link to="/help" className="hover:text-black">Help/FAQ</Link></li>
+            <li><Link to="/press" className="hover:text-black">Press</Link></li>
+            <li><Link to="/affiliates" className="hover:text-black">Affiliates</Link></li>
           </ul>
         </div>
 
-       
+      
         <div>
           <h4 className="text-[#080809] font-bold text-xl mb-8">More</h4>
           <ul className="space-y-4 text-[#5E6282] font-medium">
-            <li><a href="#" className="hover:text-black">Airlinefees</a></li>
-            <li><a href="#" className="hover:text-black">Airline</a></li>
-            <li><a href="#" className="hover:text-black">Low fare tips</a></li>
+            <li><Link to="/airlinefees" className="hover:text-black">Airlinefees</Link></li>
+            <li><Link to="/airline" className="hover:text-black">Airline</Link></li>
+            <li><Link to="/low-fare-tips" className="hover:text-black">Low fare tips</Link></li>
           </ul>
         </div>
 
        
         <div className="flex flex-col items-center lg:items-start">
-         
+        
           <div className="flex gap-6 mb-8">
-            <div className="w-10 h-10 bg-white shadow-md rounded-full flex items-center justify-center cursor-pointer hover:scale-110 transition-transform">
-              <span className="text-black text-sm">f</span>
+            <div className="w-10 h-10 bg-white shadow-md rounded-full flex items-center justify-center cursor-pointer hover:shadow-lg transition-all">
+              <FaFacebookF className="text-black" />
             </div>
             <div className="w-10 h-10 bg-gradient-to-tr from-[#F85E9F] to-[#AF37D8] shadow-md rounded-full flex items-center justify-center cursor-pointer hover:scale-110 transition-transform text-white">
-              <span className="text-xs">📸</span>
+              <FaInstagram size={18} />
             </div>
-            <div className="w-10 h-10 bg-white shadow-md rounded-full flex items-center justify-center cursor-pointer hover:scale-110 transition-transform">
-              <span className="text-black text-sm">🐦</span>
+            <div className="w-10 h-10 bg-white shadow-md rounded-full flex items-center justify-center cursor-pointer hover:shadow-lg transition-all">
+              <FaTwitter className="text-black" />
             </div>
           </div>
 
@@ -62,17 +65,24 @@ const Footer = () => {
           
          
           <div className="flex gap-2">
-            <button className="bg-black text-white px-4 py-2 rounded-full  items-center hover:opacity-80">
-              <span className="text-sm font-bold">Google</span>
+            <button className="bg-[#080809] text-white px-4 py-2 rounded-full flex items-center gap-2 hover:bg-gray-800 transition-colors">
+              <FaGooglePlay className="text-white" />
+              <div className="text-left">
+                <p className="text-[8px] uppercase leading-none">Get it on</p>
+                <p className="text-xs font-bold">Google Play</p>
+              </div>
             </button>
-            <button className="bg-black text-white px-4 py-2 rounded-full flex items-center gap-2 hover:opacity-80">
-              <span className="text-sm font-bold"> Store</span>
+            <button className="bg-[#080809] text-white px-4 py-2 rounded-full flex items-center gap-2 hover:bg-gray-800 transition-colors">
+              <FaApple className="text-white text-lg" />
+              <div className="text-left">
+                <p className="text-[8px] uppercase leading-none">Available on</p>
+                <p className="text-xs font-bold">App Store</p>
+              </div>
             </button>
           </div>
         </div>
       </div>
 
-     
       <div className="mt-20 text-center text-[#5E6282] text-sm font-medium">
         All rights reserved@jadoo.co
       </div>
