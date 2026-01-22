@@ -1,16 +1,17 @@
 import React from "react";
 import Hero from "./Hero";
 import Services from "./Services";
-import Destinations from "./DestinationCard";
+
 import BookTrip from "./BookTrip";
 import Logo from "./Logo";
 import Newsletter from "./Newsletter";
+import DestinationCard from "./DestinationCard";
 const Home = () => {
   return (
     <>
       <Hero />
       <Services />
-      <Destinations />
+      <DestinationCard />
       <BookTrip />
       <Logo />
       <Newsletter />

@@ -8,7 +8,7 @@ import Footer from './components/Footer';
 
 import Hero from './pages/Hero';
 import Services from './pages/Services';
-import Destinations from './pages/DestinationCard'; 
+
 import BookTrip from './pages/BookTrip';
 import Logo from "./pages/Logo";
 import Newsletter from './pages/Newsletter';
@@ -16,6 +16,7 @@ import Home from "./pages/Home"
 import NotFound from './pages/NotFound';
 
 
+import DestinationCard from './pages/DestinationCard';
 
 const App = () => {
   return (
@@ -27,7 +28,7 @@ const App = () => {
         <Route path="/" element={<Home />} />
         
         
-        <Route path="/destinations" element={<Destinations />} />
+       <Route path="/destinations" element={<DestinationCard />} />
         <Route path="/hotels" element={<Hero />} /> 
         <Route path="/bookings" element={<BookTrip />} />
         <Route path="*" element={<NotFound />} />
