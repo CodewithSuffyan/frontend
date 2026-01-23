@@ -1,4 +1,5 @@
 import React from 'react';
+import { IoSendSharp } from "react-icons/io5";
 
 const destinationsData = [
   {
@@ -24,7 +25,6 @@ const destinationsData = [
   }
 ];
 
-// 1. Ye sirf aik single card dikhaye ga
 const SingleCard = ({ city, price, duration, image }) => {
   return (
     <div className="bg-white rounded-[24px] shadow-lg hover:shadow-2xl transition-shadow duration-300 overflow-hidden group">
@@ -41,9 +41,7 @@ const SingleCard = ({ city, price, duration, image }) => {
           <span>{price}</span>
         </div>
         <div className="flex items-center gap-3">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M19.1667 0.833328L0.833328 8.33333L8.33333 11.6667L11.6667 19.1667L19.1667 0.833328Z" fill="black"/>
-          </svg>
+          <IoSendSharp className="text-black w-4 h-4" />
           <span className="text-sm">{duration}</span>
         </div>
       </div>
@@ -51,7 +49,6 @@ const SingleCard = ({ city, price, duration, image }) => {
   );
 };
 
-// 2. Ye Main Component hai jo export ho raha hai
 const DestinationCard = () => {
   return (
     <section className="py-20 px-6 lg:px-20 bg-white">

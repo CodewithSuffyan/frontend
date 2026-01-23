@@ -1,10 +1,10 @@
 import React from 'react';
+import { HiPlay } from "react-icons/hi";
 
 const Hero = () => {
   return (
-    <section className="relative w-full min-h-screen px-6 lg:px-20 py-12 flex flex-col lg:flex-row items-center justify-between">
+    <section className="relative w-full min-h-screen px-6 lg:px-20 py-12 flex flex-col lg:flex-row items-center justify-between overflow-hidden">
       
-     
       <div className="flex-1 z-10 text-center lg:text-left">
         <h3 className="text-orange-500 font-bold uppercase tracking-[0.2em] text-sm md:text-base mb-4">
           Best Destinations around the world
@@ -21,7 +21,6 @@ const Hero = () => {
           Preferred to sportsmen it engrossed listening. Park gate sell they west hard for the.
         </p>
         
-       
         <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-6">
           <button className="bg-[#F1A501] hover:bg-[#d99500] text-white font-medium py-4 px-8 rounded-xl shadow-xl shadow-yellow-100 transition-all duration-300">
             Find out more
@@ -29,18 +28,14 @@ const Hero = () => {
           
           <button className="flex items-center gap-4 group">
             <div className="bg-[#DF6951] p-4 rounded-full shadow-lg shadow-red-100 group-hover:scale-110 transition-transform duration-300">
-              <svg width="15" height="18" viewBox="0 0 15 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M15 9L0 17.6603L0 0.339745L15 9Z" fill="white"/>
-              </svg>
+              <HiPlay className="w-5 h-5 text-white" />
             </div>
             <span className="text-[#686D77] font-medium group-hover:text-black transition-colors">Play Demo</span>
           </button>
         </div>
       </div>
 
-    
       <div className="flex-1 relative mt-16 lg:mt-0 w-full flex justify-center">
-      
         <div className="absolute -top-10 right-0 -z-10 opacity-50 lg:opacity-100">
           
         </div>
@@ -48,7 +43,7 @@ const Hero = () => {
         <img 
           src="figma1.png" 
           alt="Traveler Girl" 
-          className="w-full max-w-[600px] h-auto object-contain relative z-10"
+          className="w-full max-w-[500px] lg:max-w-[700px] h-auto object-contain relative z-10"
         />
       </div>
       
